@@ -23,6 +23,7 @@
 
 ## Upcoming Priorities
 
+- **Standalone Quillvibe Extension Builder App (Coming Soon):** Separate desktop developer studio for authoring, regex debugging, packaging embedded fonts/presets, and testing `.qvext` add-ons with one-click desktop handoff.
 - Automated Homebrew Cask and Winget manifest checks tied to release tags.
 - Extended `.qvbible` multi-book timeline continuity checks across series.
 - Additional interior typesetting ornaments, endnotes, and print preflight checks.

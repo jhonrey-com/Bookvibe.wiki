@@ -5,6 +5,7 @@
 - **Use in Your Browser (No Download Needed):** [https://quillvibe.jhonrey.com/](https://quillvibe.jhonrey.com/) (new visitors start on [`/start`](https://quillvibe.jhonrey.com/start); returning writers go straight to [`/write`](https://quillvibe.jhonrey.com/write))
 - **Free Book Writing Course (10 Modules, 28 Lessons):** [https://quillvibe.jhonrey.com/course](https://quillvibe.jhonrey.com/course)
 - **Searchable Help Center, FAQ & Error Codes (`QV-101`–`QV-504`):** [https://quillvibe.jhonrey.com/help](https://quillvibe.jhonrey.com/help) · [`/faq`](https://quillvibe.jhonrey.com/faq)
+- **Developer Portal (`.qvext` Extensions & Developer Relations):** [https://quillvibe.jhonrey.com/developer](https://quillvibe.jhonrey.com/developer) *(Companion Extension Builder App Coming Soon)*
 - **Desktop Installers (Windows, macOS Universal, Linux — Publisher: `jhonrey.com`):** [Latest GitHub Releases (`v3.0.0`)](https://github.com/jhonrey-com/Quillvibe/releases/latest)
 - **Questions, Feedback, Bugs, or Security:** Email `quillvibe@jhonrey.com` (see [SECURITY.md](https://github.com/jhonrey-com/Quillvibe/blob/main/SECURITY.md))
 
