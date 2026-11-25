@@ -2,19 +2,22 @@
 
 ## Released Versions
 
-- **`v2.2.0` (Current — Publisher `jhonrey.com`)**:
-  - Consolidated whole-book format onto **`.qv`** (+ `.qvbible`, `.qvscene`, `.qvstyle`), moving older `.quillvibe`, `.qvibe`, `.qvbook`, and `.bookvibe` extensions to explicit Legacy Archive import.
-  - Added separate **Origin Author & Device Key (`QVK-`/`QVD-`)** and **Work Copyright Ownership Seal (`QVC-`)**.
-  - Enforced **Verified Multi-Device Co-Author Keys (`QVCA1.` / `QVCK-`)** requiring a signed token generated on a separate device.
-  - Built native **`.pdf`** trim-sized interior PDF generation alongside fixed in-DOM `@media print` printing, desktop native Save dialogs, and an export loading indicator pill.
-  - Upgraded Cover Studio with Z-index layer sorting, corner resize handles, inline Title/Subtitle/Author/Edition inputs, full shape/text properties, and top-anchored zoom scrolling; fixed Story Graph left/right midpoint port wiring; added global `Ctrl+Z` / `Ctrl+Y` undo/redo; made word spellcheck opt-in (off by default); added maximized first launch + Welcome screen desktop controls; added movable, collapsible Immersive HUD with top-edge hover dropdown strip; signed Windows builds under `CN=jhonrey.com`.
+- **`v2.3.0` (Current — Publisher `jhonrey.com`)**:
+  - Added dedicated, SEO-discoverable **`/help`** & **`/faq`** Center with advanced search, real screenshots (also shown in `/course`), and global **`QV-101`–`QV-504`** error dialogs with copyable reports for `quillvibe@jhonrey.com`.
+  - Added **Book Manuscript Image Studio** (drag-and-drop or insert images inside scenes, automatic prose text wrap across 5 layout modes, Snap-to-Grid & magnetic alignment guides, offline Background Remover with tolerance slider & Restore Original, and mobile touch support).
+  - Fixed `.qvscene` startup `classList` crash, added single-instance OS file-open forwarding into a new desktop tab, replaced HTML5 tab dragging with pointer-driven tab reordering / tear-off / window combining, and fixed New Tab blank book duplication & opening Course/Help directly in New Tab.
+  - Geometrically centered the top navigation bar, expanded favicon & nav logo artwork, removed the redundant standalone Course button from the top bar, added **Match Device (System)** theme and **Smooth Animations** toggle, locked small mobile screens cleanly to Focused layout (hiding bottom `Workspace:` pill), routed web root to `/write` (returning) or `/start` (new), added **Type-to-Confirm Book Deletion**, and added **Migrate to Another Writing Tool** exports (`.md`, `.rtf`, `.json`).
+- **`v2.2.1` – `v2.2.3`**:
+  - Renamed workspace presets to **Workspace Layout** (**Focused / Editorial / Full Studio**), removed single-item Liquid Glass mode selector in Focused editor, fixed async multi-window desktop spawning, added stacked desktop book tabs, empty **New Tab** book picker, conflict-safe live multi-window sync with alert dialog, and static course-focused SEO (`course/index.html`, `robots.txt`, `sitemap.xml`).
+- **`v2.2.0`**:
+  - Consolidated whole-book format onto **`.qv`** (+ `.qvbible`, `.qvscene`, `.qvstyle`), separated **Origin Author & Device Key (`QVK-`/`QVD-`)** from **Work Copyright Seal (`QVC-`)**, added **Verified Multi-Device Co-Author tokens (`QVCA1.`)**, native Print Interior **`.pdf`** export, global `Ctrl+Z` / `Ctrl+Y` undo/redo, Cover Studio & Story Graph fixes, and Windows Authenticode signing under `CN=jhonrey.com`.
 - **`v2.0.0` – `v2.1.0`**:
-  - Rebrand from Bookvibe to Quillvibe (`quillvibe.jhonrey.com`), protected binary `QVBX` codec, Ivory Light default theme, Basic / Intermediate / Advanced Workspace Tool Levels, `/course` Academy page, Cover Studio layers & snap guides, right-click proofreading menus, Self-Hosted HTTPS sync, and transparent boxless icon assets.
+  - Rebrand to Quillvibe (`quillvibe.jhonrey.com`), protected binary `QVBX` container, Ivory Light default theme, `/course` Academy, Cover Studio layers, right-click proofreading marks, and Self-Hosted HTTPS sync.
 
 ---
 
 ## Upcoming Priorities
 
-- Automated Homebrew Cask and Winget manifest checks tied directly to release tags.
-- Extended `.qvbible` multi-book timeline continuity auditing across book series.
-- Additional interior typesetting ornaments, endnotes support, and CMYK print preflight checks.
+- Automated Homebrew Cask and Winget manifest checks tied to release tags.
+- Extended `.qvbible` multi-book timeline continuity checks across series.
+- Additional interior typesetting ornaments, endnotes, and print preflight checks.
