@@ -1,6 +1,6 @@
-# Browser Edition vs. Desktop Installers (`v2.3.0`)
+# Browser Edition vs. Desktop Installers (`v3.0.0`)
 
-Core writing, Manuscript Image Studio (text wrap, snap-to-grid, offline background remover), proofreading, Cover Studio, Print `.pdf` / `.epub` export, Migrate-Out exports (`.md`, `.rtf`, `.json`), Origin Keys, Work Copyright Seals, Verified Co-Author tokens, `/course`, `/help`, and protected `.qv` files run on both web and desktop:
+Core writing, Manuscript Image Studio (text wrap, snap-to-grid, offline background remover), proofreading, Offline Book Cover Studio (8-point handles, grouping, `PNG 1x/2x/3x` / `JPEG` / `SVG`), Dual-Mode Story Graph (`Storyboard` + `Force Graph` + `.canvas`), Print `.pdf` / `.epub` export, Migrate-Out exports (`.md`, `.rtf`, `.json`), Origin Keys, Work Copyright Seals, Verified Co-Author tokens, `/course`, `/help`, and protected `.qv` files run on both web and desktop:
 
 | Feature | Website Version (`https://quillvibe.jhonrey.com/`) | Desktop App (Windows / macOS / Linux) |
 | :--- | :--- | :--- |
